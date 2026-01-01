@@ -1,0 +1,89 @@
+/* ================== Dashboard Global ================== */
+body {
+  background: #f7f9fc;
+  font-family: 'Inter', system-ui, Arial, sans-serif;
+  color: #212529;
+  overflow-x: hidden;
+}
+
+/* ================== Navbar ================== */
+.navbar {
+  background-color: #0d6efd; /* your original blue */
+  color: #fff;
+}
+.navbar .navbar-brand,
+.navbar .nav-link {
+  color: #fff !important;
+  font-weight: 600;
+  transition: color 0.3s;
+}
+.navbar .nav-link:hover {
+  color: #ffe066 !important; /* light yellow for hover visibility */
+}
+
+/* ================== Cards ================== */
+.card {
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+  background: #fff;
+}
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+/* ================== Buttons ================== */
+.btn-primary {
+  background-color: #0d6efd;
+  border: none;
+  color: #fff;
+}
+.btn-primary:hover {
+  background-color: #0b5ed7;
+  color: #fff;
+}
+.btn-outline-primary {
+  border: 1.5px solid #0d6efd;
+  color: #0d6efd;
+}
+.btn-outline-primary:hover {
+  background-color: #0d6efd;
+  color: #fff;
+}
+
+/* ================== Tables ================== */
+.table-responsive {
+  width: 100%;
+  overflow-x: auto;
+}
+.table th {
+  background-color: #0d6efd;
+  color: #fff;
+}
+.table-striped tbody tr:nth-child(odd) {
+  background-color: #f1f5fb;
+}
+.table td, .table th {
+  white-space: nowrap;
+  vertical-align: middle;
+}
+
+/* ================== Dashboard Titles ================== */
+.dashboard-title {
+  font-weight: 600;
+  color: #0d6efd;
+}
+
+/* ================== Alerts ================== */
+.alert {
+  border-radius: 8px;
+}
+
+/* ================== Responsive Adjustments ================== */
+@media (max-width: 992px) {
+  .dashboard-title { font-size: 1.3rem; }
+  table th, table td { font-size: 0.9rem; }
+}
+@media (max-width: 600px) {
+  .btn { font-size: 0.85rem; padding: 0.35rem 0.75rem; }
+}
